@@ -11,7 +11,6 @@ Most of my recent work resides in private repositories. The public ones are the 
 - **[RentDaddy](https://github.com/reematcs/RentDaddy)** (2025): EZRA, a web application for managing apartment rentals, built with a remote volunteer team at the Commit Your Code developer community. I set up the cloud deployment (Docker, Terraform, AWS, GitHub Actions) and worked on the lease and e-signature features (Go, React, TypeScript).
 - **[basic-multiregion-webapp-azure](https://github.com/reematcs/basic-multiregion-webapp-azure)** (2024–2025): a health dashboard deployed across two Azure regions, with Traffic Manager routing, controlled failover and private endpoints. The infrastructure is defined in Terraform.
 - **[capstone](https://github.com/reematcs/capstone)** (2020): classification of comic book pages by penciler using a CNN, which was my capstone project at General Assembly.
-- **[advent-of-code-2024-go](https://github.com/reematcs/advent-of-code-2024-go)** (2024): solutions to Advent of Code 2024, written in Go.
 
 ## Background
 
