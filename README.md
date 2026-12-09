@@ -1,6 +1,6 @@
-# Reem Mokhtar
+# Reem T. Mokhtar
 
-My name is Reem Mokhtar, and I am a computer scientist based in Jeddah, Saudi Arabia. I hold three degrees in computer science and have taught the subject at university level, in addition to working in software, data analysis and IT management.
+My name is Reem T. Mokhtar, and I am a computer scientist based in Jeddah, Saudi Arabia. I hold three degrees in computer science and have taught the subject at university level, in addition to working in software, data analysis and IT management.
 
 In short, I am currently interested in hands-on engineering: a smart greenhouse run by Raspberry Pi computers and ESP32 microcontrollers, 3D printing, robotics and amateur radio. A description of these projects is available at **[reematcs.github.io](https://reematcs.github.io)**.
 
